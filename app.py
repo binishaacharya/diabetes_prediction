@@ -3,7 +3,7 @@ import joblib
 import numpy as np
 
 model = joblib.load("logistic_regression_model.joblib")
-scaler = joblib.load("diabees_scaler.joblib")
+scaler = joblib.load("diabetes_scaler.joblib")
 
 st.title("Diabetes Prediction App")
 
